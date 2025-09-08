@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ACTODO/static/css/main.c398d6bf.css",
+    "main.js": "/ACTODO/static/js/main.1224f8eb.js",
+    "index.html": "/ACTODO/index.html",
+    "main.c398d6bf.css.map": "/ACTODO/static/css/main.c398d6bf.css.map",
+    "main.1224f8eb.js.map": "/ACTODO/static/js/main.1224f8eb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c398d6bf.css",
+    "static/js/main.1224f8eb.js"
+  ]
+}
